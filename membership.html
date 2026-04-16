@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Membership — Nexus Arena</title>
+  <meta name="description" content="Choose a Nexus Arena membership plan and unlock unlimited access, priority booking, and exclusive perks." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── NAVBAR ── -->
+  <header>
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+      <a href="index.html" class="nav-logo" aria-label="Nexus Arena Home">
+        <div class="nav-logo-icon" aria-hidden="true">⬡</div>
+        NEXUS<span class="accent">&nbsp;ARENA</span>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="booking.html">Book Slot</a></li>
+        <li><a href="membership.html">Membership</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a href="booking.html" class="nav-cta" role="button">Book Now</a>
+      <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+    <nav class="mobile-nav" role="navigation" aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="booking.html">Book Slot</a>
+      <a href="membership.html">Membership</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ── PAGE HERO ── -->
+    <section class="page-hero" aria-labelledby="membership-hero-heading">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-badge">
+        <span class="hero-badge-dot" aria-hidden="true"></span>
+        Exclusive Member Benefits
+      </div>
+      <h1 id="membership-hero-heading">Join the <span class="gradient-text">Inner Circle</span></h1>
+      <p>Unlimited access, priority booking, coaching credits, tournament entry and a whole lot more. Pick the plan that fits your grind.</p>
+    </section>
+
+    <!-- ── ACTIVE MEMBERSHIP BANNER ── -->
+    <section class="section" style="padding-top:0;padding-bottom:0;" aria-label="Active membership status">
+      <div class="section-inner">
+        <div id="activeMembership" class="active-membership hidden" role="status" aria-live="polite">
+          <div class="active-membership-left">
+            <div class="active-membership-icon" aria-hidden="true">🏆</div>
+            <div>
+              <h3 id="activePlanName">Active Plan</h3>
+              <p id="activePlanDesc">Your membership is active.</p>
+            </div>
+          </div>
+          <div style="display:flex;align-items:center;gap:1rem;flex-wrap:wrap;">
+            <span class="active-tag">● Active</span>
+            <button id="cancelMembership" class="btn btn-secondary btn-sm" aria-label="Cancel current membership">Cancel Plan</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── PLANS ── -->
+    <section class="section" aria-labelledby="plans-heading">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="section-tag">Choose Your Plan</span>
+          <h2 class="section-title" id="plans-heading">Power Up Your <span class="gradient-text">Membership</span></h2>
+          <p class="section-desc">Every plan includes free birthday sessions, member-only events, and a Nexus Arena profile card.</p>
+        </div>
+
+        <div class="plans-grid">
+
+          <!-- WEEKLY -->
+          <div class="glass-card plan-card reveal">
+            <div class="plan-tier">Starter</div>
+            <div class="plan-name">Weekly Pass</div>
+            <div class="plan-price" aria-label="Price: 299 rupees per week">
+              <span class="plan-price-currency">₹</span>
+              <span class="plan-price-amount">299</span>
+              <span class="plan-price-period">/ week</span>
+            </div>
+            <p class="plan-desc">Perfect for casual players or first-timers who want to test the arena.</p>
+            <div class="plan-divider"></div>
+            <ul class="plan-features" role="list">
+              <li class="plan-feature"><span class="plan-feature-icon" aria-hidden="true">✓</span> 10 hours of Challenger access</li>
+              <li class="plan-feature"><span class="plan-feature-icon" aria-hidden="true">✓</span> Standard slot booking priority</li>
+              <li class="plan-feature"><span class="plan-feature-icon" aria-hidden="true">✓</span> Access to community Discord</li>
+              <li class="plan-feature"><span class="plan-feature-icon" aria-hidden="true">✓</span> 1 free tournament entry</li>
+              <li class="plan-feature disabled"><span class="plan-feature-icon" aria-hidden="true">✕</span> Elite / Genesis stations</li>
+              <li class="plan-feature disabled"><span class="plan-feature-icon" aria-hidden="true">✕</span> Coaching credits</li>
+              <li class="plan-feature disabled"><span class="plan-feature-icon" aria-hidden="true">✕</span> Nexus Arena merch discount</li>
+            </ul>
+            <button
+              class="btn btn-secondary w-full"
+              data-plan="weekly"
+              data-plan-name="Weekly Pass"
+              data-price="₹299/week"
+              aria-label="Purchase Weekly Pass membership"
+            >
+              Get Weekly Pass
+            </button>
+          </div>
+
+          <!-- MONTHLY (featured) -->
+          <div class="glass-card plan-card featured reveal">
+            <div class="plan-tier">Most Popular</div>
+            <div class="plan-name">Monthly Pro</div>
+            <div class="plan-price" aria-label="Price: 899 rupees per month">
+              <span class="plan-price-currency">₹</span>
+              <span class="plan-price-amount">899</span>
+              <span class="plan-price-period">/ month</span>
+            </div>
+            <p class="plan-desc">The sweet spot for serious gamers who grind multiple days a week.</p>
+            <div class="plan-divider"></div>
+            <ul class="plan-features" role="list">
+              <li class="plan-feature"><span class="plan-feature-icon" aria-hidden="true">✓</span> 50 hours across all tier stations</li>
+              <li class="plan-feature"><span class="plan-feature-icon" aria-hidden="true">✓</span> Priority slot booking (24hr advance)</li>
+              <li class="plan-feature"><span class="plan-feature-icon" aria-hidden="true">✓</span> Elite &amp; Genesis station access</li>
+              <li class="plan-feature"><span class="plan-feature-icon" aria-hidden="true">✓</span> 2 coaching credits per month</li>
+              <li class="plan-feature"><span class="plan-feature-icon" aria-hidden="true">✓</span> All tournaments included</li>
+              <li class="plan-feature"><span class="plan-feature-icon" aria-hidden="true">✓</span> 10% merch discount</li>
+              <li class="plan-feature disabled"><span class="plan-feature-icon" aria-hidden="true">✕</span> VIP lounge access</li>
+            </ul>
+            <button
+              class="btn btn-primary w-full"
+              data-plan="monthly"
+              data-plan-name="Monthly Pro"
+              data-price="₹899/month"
+              aria-label="Purchase Monthly Pro membership"
+            >
+              ⚡ Get Monthly Pro
+            </button>
+          </div>
+
+          <!-- PREMIUM -->
+          <div class="glass-card plan-card reveal">
+            <div class="plan-tier">Ultimate</div>
+            <div class="plan-name">Apex Premium</div>
+            <div class="plan-price" aria-label="Price: 2499 rupees per year">
+              <span class="plan-price-currency">₹</span>
+              <span class="plan-price-amount">2499</span>
+              <span class="plan-price-period">/ year</span>
+            </div>
+            <p class="plan-desc">For true arena warriors who live and breathe competitive gaming, year-round.</p>
+            <div class="plan-divider"></div>
+            <ul class="plan-features" role="list">
+              <li class="plan-feature"><span class="plan-feature-icon" aria-hidden="true">✓</span> Unlimited hours — all stations</li>
+              <li class="plan-feature"><span class="plan-feature-icon" aria-hidden="true">✓</span> Instant priority booking always</li>
+              <li class="plan-feature"><span class="plan-feature-icon" aria-hidden="true">✓</span> Genesis (RTX 4090) reserved slot</li>
+              <li class="plan-feature"><span class="plan-feature-icon" aria-hidden="true">✓</span> 10 coaching credits per year</li>
+              <li class="plan-feature"><span class="plan-feature-icon" aria-hidden="true">✓</span> All tournaments + VIP seats</li>
+              <li class="plan-feature"><span class="plan-feature-icon" aria-hidden="true">✓</span> 25% merch &amp; café discount</li>
+              <li class="plan-feature"><span class="plan-feature-icon" aria-hidden="true">✓</span> VIP lounge &amp; private rooms</li>
+            </ul>
+            <button
+              class="btn btn-purple w-full"
+              data-plan="premium"
+              data-plan-name="Apex Premium"
+              data-price="₹2499/year"
+              aria-label="Purchase Apex Premium annual membership"
+            >
+              🏆 Go Apex Premium
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── PERKS ── -->
+    <section class="section" aria-labelledby="perks-heading" style="padding-top:0;">
+      <div class="section-inner">
+        <div class="section-header">
+          <span class="section-tag">Member Perks</span>
+          <h2 class="section-title" id="perks-heading">Exclusive Benefits <span class="gradient-text">Just for Members</span></h2>
+        </div>
+        <div class="features-grid">
+          <div class="glass-card feature-card reveal">
+            <div class="feature-icon green" aria-hidden="true">🎟️</div>
+            <h3>Tournament Entry Credits</h3>
+            <p>Members get automatic tournament entry credits every month. No registration fees — just show up and compete for real prize money.</p>
+          </div>
+          <div class="glass-card feature-card reveal">
+            <div class="feature-icon purple" aria-hidden="true">🧑‍🏫</div>
+            <h3>Coaching Sessions</h3>
+            <p>Monthly Pro and Apex Premium members receive coaching credits redeemable with our certified Diamond+ coaches across all major titles.</p>
+          </div>
+          <div class="glass-card feature-card reveal">
+            <div class="feature-icon cyan" aria-hidden="true">🛍️</div>
+            <h3>Merch &amp; Café Discounts</h3>
+            <p>Save on energy drinks, gaming merch, peripherals and Nexus Arena branded apparel at our in-house store — up to 25% off for Apex members.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ── FOOTER ── -->
+  <footer role="contentinfo">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">NEXUS<span> ARENA</span></div>
+        <p class="footer-tagline">Mumbai's most advanced gaming studio. Where hardware meets passion and every session is a step toward greatness.</p>
+        <div class="social-links" aria-label="Social media links">
+          <a href="#" class="social-link" aria-label="Discord">💬</a>
+          <a href="#" class="social-link" aria-label="Instagram">📸</a>
+          <a href="#" class="social-link" aria-label="YouTube">▶️</a>
+          <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Studio</h4>
+        <ul role="list">
+          <li><a href="services.html">Our Services</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="membership.html">Membership</a></li>
+          <li><a href="booking.html">Book a Slot</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Community</h4>
+        <ul role="list">
+          <li><a href="#">Tournaments</a></li>
+          <li><a href="#">Leaderboard</a></li>
+          <li><a href="#">Coaching</a></li>
+          <li><a href="#">Discord</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul role="list">
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Nexus Arena Pvt. Ltd. All rights reserved. Thane, Mumbai, MH.</p>
+      <div class="footer-status">
+        <span class="status-dot" aria-hidden="true"></span>
+        All systems operational
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

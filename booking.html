@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book a Slot — Nexus Arena</title>
+  <meta name="description" content="Reserve your gaming station at Nexus Arena. Choose your time slot, station tier and game — and we'll have it ready." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── NAVBAR ── -->
+  <header>
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+      <a href="index.html" class="nav-logo" aria-label="Nexus Arena Home">
+        <div class="nav-logo-icon" aria-hidden="true">⬡</div>
+        NEXUS<span class="accent">&nbsp;ARENA</span>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="booking.html">Book Slot</a></li>
+        <li><a href="membership.html">Membership</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a href="booking.html" class="nav-cta" role="button">Book Now</a>
+      <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+    <nav class="mobile-nav" role="navigation" aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="booking.html">Book Slot</a>
+      <a href="membership.html">Membership</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ── PAGE HERO ── -->
+    <section class="page-hero" aria-labelledby="booking-hero-heading">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-badge">
+        <span class="hero-badge-dot" aria-hidden="true"></span>
+        Live Availability
+      </div>
+      <h1 id="booking-hero-heading">Reserve Your <span class="gradient-text">Station</span></h1>
+      <p>Pick a time slot, choose your tier, and lock in your session. Slots fill up fast — book early.</p>
+    </section>
+
+    <!-- ── BOOKING SECTION ── -->
+    <section class="section" aria-label="Booking form and list">
+      <div class="section-inner">
+        <div class="booking-grid">
+
+          <!-- FORM -->
+          <div class="glass-card booking-form-card reveal">
+            <h2 class="form-title">Book a Session</h2>
+            <p class="form-subtitle">Fill in your details to secure your slot.</p>
+
+            <div id="bookingAlert" class="alert" role="alert" aria-live="polite"></div>
+
+            <form id="bookingForm" novalidate aria-label="Slot booking form">
+              <div class="form-group">
+                <label class="form-label" for="playerName">Player Name <span aria-hidden="true" style="color:var(--clr-green)">*</span></label>
+                <input
+                  type="text"
+                  id="playerName"
+                  class="form-control"
+                  placeholder="Enter your gamer tag or name"
+                  maxlength="60"
+                  autocomplete="name"
+                  required
+                  aria-required="true"
+                />
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label" for="timeSlot">Time Slot <span aria-hidden="true" style="color:var(--clr-green)">*</span></label>
+                  <select id="timeSlot" class="form-control" required aria-required="true">
+                    <option value="">Select slot</option>
+                    <option value="6:00 AM – 8:00 AM">6:00 AM – 8:00 AM</option>
+                    <option value="8:00 AM – 10:00 AM">8:00 AM – 10:00 AM</option>
+                    <option value="10:00 AM – 12:00 PM">10:00 AM – 12:00 PM</option>
+                    <option value="12:00 PM – 2:00 PM">12:00 PM – 2:00 PM</option>
+                    <option value="2:00 PM – 4:00 PM">2:00 PM – 4:00 PM</option>
+                    <option value="4:00 PM – 6:00 PM">4:00 PM – 6:00 PM</option>
+                    <option value="6:00 PM – 8:00 PM">6:00 PM – 8:00 PM</option>
+                    <option value="8:00 PM – 10:00 PM">8:00 PM – 10:00 PM</option>
+                    <option value="10:00 PM – 12:00 AM">10:00 PM – 12:00 AM</option>
+                    <option value="12:00 AM – 2:00 AM">12:00 AM – 2:00 AM (Night)</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="station">Station Tier</label>
+                  <select id="station" class="form-control" aria-label="Select station tier">
+                    <option value="">Any available</option>
+                    <option value="Challenger">Challenger (RTX 3080)</option>
+                    <option value="Elite">Elite (RTX 4080S)</option>
+                    <option value="Genesis">Genesis (RTX 4090)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="gameType">Game / Activity</label>
+                <select id="gameType" class="form-control" aria-label="Select game or activity">
+                  <option value="">Not specified</option>
+                  <option value="Valorant">Valorant</option>
+                  <option value="BGMI">BGMI / PUBG Mobile</option>
+                  <option value="CS2">Counter-Strike 2</option>
+                  <option value="FC25">FC25</option>
+                  <option value="GTA V">GTA V</option>
+                  <option value="God of War">God of War Ragnarök</option>
+                  <option value="Cyberpunk 2077">Cyberpunk 2077</option>
+                  <option value="Fortnite">Fortnite</option>
+                  <option value="Apex Legends">Apex Legends</option>
+                  <option value="VR Session">VR Session</option>
+                  <option value="Coaching">Coaching Session</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+
+              <button type="submit" class="btn btn-primary w-full" style="margin-top:0.5rem;" aria-label="Confirm booking">
+                ⚡ Confirm Booking
+              </button>
+            </form>
+
+            <!-- Info chips -->
+            <div style="display:flex;gap:0.75rem;flex-wrap:wrap;margin-top:1.5rem;">
+              <span style="font-family:var(--font-ui);font-size:0.72rem;font-weight:700;letter-spacing:0.08em;color:var(--clr-muted);background:rgba(255,255,255,0.04);border:1px solid var(--clr-border);padding:0.3rem 0.75rem;border-radius:6px;">🔒 Secure Slot Hold</span>
+              <span style="font-family:var(--font-ui);font-size:0.72rem;font-weight:700;letter-spacing:0.08em;color:var(--clr-muted);background:rgba(255,255,255,0.04);border:1px solid var(--clr-border);padding:0.3rem 0.75rem;border-radius:6px;">📵 No prepayment needed</span>
+              <span style="font-family:var(--font-ui);font-size:0.72rem;font-weight:700;letter-spacing:0.08em;color:var(--clr-muted);background:rgba(255,255,255,0.04);border:1px solid var(--clr-border);padding:0.3rem 0.75rem;border-radius:6px;">⏱️ 2-hour sessions</span>
+            </div>
+          </div>
+
+          <!-- BOOKING LIST -->
+          <div class="glass-card booking-list-card reveal">
+            <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:1.5rem;flex-wrap:wrap;gap:0.75rem;">
+              <div>
+                <h2 class="form-title">Today's Bookings</h2>
+                <p class="form-subtitle">
+                  <span id="bookingCount">0</span> slots reserved
+                </p>
+              </div>
+              <button id="clearBookings" class="btn btn-secondary btn-sm" aria-label="Clear all bookings">
+                Clear All
+              </button>
+            </div>
+
+            <div id="bookingList" aria-live="polite" aria-label="List of bookings">
+              <!-- Rendered by JS -->
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── BOOKING INFO CARDS ── -->
+    <section class="section" aria-labelledby="booking-info-heading" style="padding-top:0;">
+      <div class="section-inner">
+        <h2 class="section-title text-center" id="booking-info-heading" style="margin-bottom:2rem;">
+          What to <span class="gradient-text">Expect</span>
+        </h2>
+        <div class="features-grid">
+          <div class="glass-card feature-card reveal">
+            <div class="feature-icon green" aria-hidden="true">1️⃣</div>
+            <h3>Book Online</h3>
+            <p>Fill in your name and pick any available time slot above. Your session is instantly confirmed — no queuing, no waiting at the counter.</p>
+          </div>
+          <div class="glass-card feature-card reveal">
+            <div class="feature-icon cyan" aria-hidden="true">2️⃣</div>
+            <h3>Arrive &amp; Check In</h3>
+            <p>Walk in 10 minutes before your slot. Our staff will verify your booking and escort you to your reserved station with everything already configured.</p>
+          </div>
+          <div class="glass-card feature-card reveal">
+            <div class="feature-icon purple" aria-hidden="true">3️⃣</div>
+            <h3>Game &amp; Grind</h3>
+            <p>Your session begins — full access to your station, peripherals, and the Nexus network. Post-session, grab a review from our in-house coaches.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ── FOOTER ── -->
+  <footer role="contentinfo">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">NEXUS<span> ARENA</span></div>
+        <p class="footer-tagline">Mumbai's most advanced gaming studio. Where hardware meets passion and every session is a step toward greatness.</p>
+        <div class="social-links" aria-label="Social media links">
+          <a href="#" class="social-link" aria-label="Discord">💬</a>
+          <a href="#" class="social-link" aria-label="Instagram">📸</a>
+          <a href="#" class="social-link" aria-label="YouTube">▶️</a>
+          <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Studio</h4>
+        <ul role="list">
+          <li><a href="services.html">Our Services</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="membership.html">Membership</a></li>
+          <li><a href="booking.html">Book a Slot</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Community</h4>
+        <ul role="list">
+          <li><a href="#">Tournaments</a></li>
+          <li><a href="#">Leaderboard</a></li>
+          <li><a href="#">Coaching</a></li>
+          <li><a href="#">Discord</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul role="list">
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Nexus Arena Pvt. Ltd. All rights reserved. Thane, Mumbai, MH.</p>
+      <div class="footer-status">
+        <span class="status-dot" aria-hidden="true"></span>
+        All systems operational
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
